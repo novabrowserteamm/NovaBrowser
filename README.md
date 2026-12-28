@@ -62,10 +62,3 @@ Suggestions, bug reports, and ideas for improvement are appreciated.
 
 NovaBrowser is an independent project and is not affiliated with or endorsed by Google, Microsoft, or other browser vendors.
 
----
-
-\<p align="center">
-&#x20; \*\*NovaBrowser\*\*
-&#x20; \<br>
-&#x20; \<i>Browse beyond the ordinary.\</i>
-\</p>
